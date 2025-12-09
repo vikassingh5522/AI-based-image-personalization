@@ -1,4 +1,4 @@
-﻿# AI-based-image-personalization
+
 
 # AI-based Image Personalization
 
@@ -40,3 +40,4 @@ This repository contains a full-stack application to enable AI-driven image pers
 1. Clone the repository  
    ```bash
    git clone https://github.com/vikassingh5522/AI-based-image-personalization.git
+
